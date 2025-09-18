@@ -1,0 +1,44 @@
+name: GooDzAttack
+version: '1.0-SNAPSHOT'
+main: de.goodzclan.gooDzAttack.GooDzAttack
+api-version: '1.21'
+
+dependencies:
+  server:
+    LuckPerms:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    ClansLite:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    ProtocolLib:
+      load: BEFORE
+      required: true
+      join-classpath: true
+permissions:
+  invsee.use:
+    default: false
+  armorsee.use:
+    default: false
+  onlineheads.use:
+    default: false
+  shop.use:
+    default: false
+  fastwl.use:
+    default: false
+  goodzattack.vanish:
+      default: false
+  gm.survival:
+    default: false
+  gm.adventure:
+    default: false
+  gm.creative:
+    default: false
+  gm.spectator:
+    default: false
+  goodzattack.mute:
+    default: false
+  goodzattack.tc:
+    default: false
